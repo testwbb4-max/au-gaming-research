@@ -5,7 +5,6 @@
   "description": "Australian gaming technology and statistical research",
   "private": true,
   "main": "server.js",
-  "packageManager": "npm@10.9.9",
   "scripts": {
     "start": "node server.js",
     "postinstall": "node -e \"require('fs').mkdirSync('node_modules', { recursive: true })\""
